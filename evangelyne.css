@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&family=Jost:wght@500&family=Mea+Culpa&display=swap');
+.wreva{--ac:#b5788f;--si:#a9637d;--pa:#fffdf8;--pa2:#f3efe6;--ti:#2a2f45;--no:#666a7d;--su:#6b7088;--ra:rgba(62,70,110,.12);position:relative;width:350px;max-width:100%;height:250px;margin:12px auto;outline:1px solid var(--ac);outline-offset:4px;background:var(--pa);line-height:1;text-align:left}
+html.wom-luna .wreva{--si:#d79db2;--pa:#20232e;--pa2:#191b24;--ti:#e6ebf6;--no:#aeb4c2;--su:#9aa6c0;--ra:rgba(0,0,0,.42)}
+.wreva,.wreva *{box-sizing:border-box}
+.wreva__caja{position:absolute;inset:0;overflow:hidden;background:linear-gradient(transparent 32%,var(--ra) 33.2%,transparent 33.4%,transparent 65.5%,var(--ra) 66.7%,transparent 66.9%),radial-gradient(120% 120% at 70% 40%,var(--pa) 40%,var(--pa2))}
+.wreva__caja>*{position:absolute;display:block}
+.wreva__foto{inset:0;clip-path:inset(0 0 0 0 round 0px/0px);transition:clip-path .9s cubic-bezier(.6,0,.2,1),transform .9s cubic-bezier(.6,0,.2,1)}
+.wreva__foto img{position:absolute;top:0;left:0;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;object-fit:cover;object-position:center}
+.wreva__foto::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,24,36,.78),rgba(20,24,36,.36) 26%,transparent 50%);transition:opacity .6s}
+.wreva__aro{left:12px;top:36px;width:134px;height:178px;border-radius:50%;border:1px solid var(--ac);box-shadow:inset 0 0 0 4px var(--pa),inset 0 0 0 5px color-mix(in srgb,var(--ac) 55%,transparent);opacity:0;transform:scale(1.25);transition:opacity .3s,transform .5s}
+.wreva__nom{left:0;right:0;bottom:11px;text-align:center;transition:opacity .5s ease .5s,transform .6s ease .5s}
+.wreva__nom b{display:block;font:400 54px/.9 'Mea Culpa',cursive;letter-spacing:0;color:#fbf7f2!important;text-shadow:0 1px 3px rgba(15,18,30,.7),0 0 16px rgba(15,18,30,.6)}
+.wreva__nom em{display:block;margin:18px 0 0;font:500 10px/1 'Jost',sans-serif;letter-spacing:4px;text-transform:uppercase;color:#f0dbe3!important}
+.wreva__carta{left:162px;top:30px;width:182px}
+.wreva__carta span{position:relative;display:block;width:max-content;font:400 29px/30px 'Italianno',cursive;letter-spacing:0;color:var(--ti)!important;opacity:0;clip-path:inset(-30% 105% -30% -5%);transition:clip-path .3s,opacity .2s}
+.wreva__carta .q{--d:.6s;font:500 9.5px/30px 'Jost',sans-serif;letter-spacing:2.4px;text-transform:uppercase;color:var(--su)!important}
+.wreva__carta .l1{--d:.95s}
+.wreva__carta .no{--d:1.55s;color:var(--no)!important}
+.wreva__carta .no::after{content:"";position:absolute;left:-3px;right:-4px;top:52%;height:1px;background:var(--ti);transform:rotate(-2deg) scaleX(0);transform-origin:0 50%}
+.wreva__carta .si{--d:2.8s;margin-left:14px;font-size:38px;color:var(--si)!important}
+.wreva__carta .l2{--d:3.35s}
+.wreva__carta .fi{--d:3.7s;margin:12px 0 0 6px;font:400 30px/34px 'Mea Culpa',cursive}
+.wreva__sello{right:16px;bottom:17px;width:36px;height:36px;border-radius:47% 53% 50% 50%/52% 48% 53% 47%;background:radial-gradient(circle at 36% 30%,color-mix(in srgb,var(--ac) 70%,#fff),var(--ac) 45%,color-mix(in srgb,var(--ac) 68%,#2a1020));box-shadow:0 2px 5px rgba(0,0,0,.35),inset 0 0 0 4px color-mix(in srgb,var(--ac) 82%,#2a1020);font:400 21px/35px 'Mea Culpa',cursive;color:#f3dfe7!important;text-align:center;opacity:0;transform:scale(2.2) rotate(-25deg);transition:opacity .2s,transform .2s}
+.wreva:hover .wreva__foto{clip-path:inset(2px 113px 78px 113px round 62px/85px);transform:translate(-96px,38px)}
+.wreva:hover .wreva__foto::after{opacity:0}
+.wreva:hover .wreva__nom{opacity:0;transform:translateY(8px);transition:opacity .3s,transform .4s}
+.wreva:hover .wreva__aro{opacity:1;transform:none;transition:opacity .5s ease .7s,transform .7s cubic-bezier(.2,.8,.2,1) .6s}
+.wreva:hover .wreva__carta span{opacity:1;clip-path:inset(-30% -12% -30% -5%);transition:clip-path .7s linear var(--d),opacity .1s linear var(--d)}
+.wreva:hover .wreva__carta .no::after{transform:rotate(-2deg) scaleX(1);transition:transform .25s ease 2.35s}
+.wreva:hover .wreva__sello{opacity:1;transform:rotate(-8deg);transition:opacity .15s ease 4.2s,transform .3s cubic-bezier(.3,1.5,.5,1) 4.2s}
